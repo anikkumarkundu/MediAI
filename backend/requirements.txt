@@ -8,3 +8,5 @@ langchain-ollama
 pwdlib[argon2]
 python-jose[cryptography]
 PyMuPDF
+pytesseract
+Pillow
